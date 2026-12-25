@@ -6,15 +6,12 @@
       "location": "Perambalur, Tamil Nadu — now being upgraded to 120 kW DC fast charging.",
       "kw": 120,
       "status": "In Progress",
-      "amenities": [
-        "App-less payment",
-        "Café",
-        "Restroom",
-        "Parking"
-      ],
+      "amenities": ["App-less payment", "Café", "Restroom", "Parking"],
       "maps": "",
       "query": "",
-      "photo": ""
+      "photo": "",
+      "lat": null,
+      "lng": null
     },
     {
       "name": "Asif Hotel-Near Toll",
@@ -22,15 +19,12 @@
       "location": "Near Thirumandurai Toll on the Trichy ↔ Chennai Highway, Tamil Nadu — coming soon.",
       "kw": 120,
       "status": "In Progress",
-      "amenities": [
-        "App-less payment",
-        "Café",
-        "Restroom",
-        "Parking"
-      ],
+      "amenities": ["App-less payment", "Café", "Restroom", "Parking"],
       "maps": "",
       "query": "asif Briyani Hotel near thirumandurai toll plaza",
-      "photo": ""
+      "photo": "",
+      "lat": null,
+      "lng": null
     }
   ]
 }
