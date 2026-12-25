@@ -8,9 +8,8 @@
   <link rel="icon" type="image/png" href="/assets/favicon.png">
 </head>
 <body>
-  <!-- Decap CMS. Login requires the GitHub OAuth proxy described in PUBLISHING.md
-       (set backend.base_url + auth_endpoint in config.yml once deployed),
-       or swap this script for Sveltia CMS for access-token login. -->
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <!-- Sveltia CMS (Decap-compatible). Sign in with a fine-grained GitHub access token
+       scoped only to this repository, Contents read/write. Token stays in your browser. -->
+  <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
 </body>
 </html>
