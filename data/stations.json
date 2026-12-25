@@ -1,8 +1,8 @@
 {
   "stations": [
     {
-      "name": "Perambalur – Ashwins",
-      "where": "Perambalur · Ashwins",
+      "name": "Aswins Veg Restaurant (Perambalur - Highway)",
+      "where": "Chennai ↔ Trichy Highway",
       "location": "Perambalur, Tamil Nadu — now being upgraded to 120 kW DC fast charging.",
       "kw": 120,
       "status": "In Progress",
@@ -13,15 +13,15 @@
         "Parking"
       ],
       "maps": "",
-      "photo": "",
-      "query": "Ashwins, Perambalur, Tamil Nadu"
+      "query": "",
+      "photo": ""
     },
     {
-      "name": "Thirumandurai",
-      "where": "Near Thirumandurai Toll · Trichy ↔ Chennai Highway",
-      "location": "Near Thirumandurai Toll on the Trichy ↔ Chennai Highway, Tamil Nadu — coming soon, a planned stop on one of the state’s busiest corridors.",
+      "name": "Asif Hotel-Near Toll",
+      "where": "Near Thirumandurai Toll · Chennai ↔ Trichy Highway",
+      "location": "Near Thirumandurai Toll on the Trichy ↔ Chennai Highway, Tamil Nadu — coming soon.",
       "kw": 120,
-      "status": "Planned",
+      "status": "In Progress",
       "amenities": [
         "App-less payment",
         "Café",
@@ -29,8 +29,8 @@
         "Parking"
       ],
       "maps": "",
-      "photo": "",
-      "query": "Thirumandurai Toll, Tamil Nadu"
+      "query": "asif Briyani Hotel near thirumandurai toll plaza",
+      "photo": ""
     }
   ]
 }
