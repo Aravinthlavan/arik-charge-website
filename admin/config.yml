@@ -38,5 +38,7 @@ collections:
                 widget: "list"
                 hint: "One per line, e.g. App-less payment, Café, Restroom, Parking"
               - { name: "maps", label: "Google Maps link (optional)", widget: "string", required: false }
+              - { name: "lat", label: "Exact latitude (for Directions + distance)", widget: "number", value_type: "float", required: false, hint: "In Google Maps, long-press the exact charger spot, copy the first number. Example: 11.234567" }
+              - { name: "lng", label: "Exact longitude (for Directions + distance)", widget: "number", value_type: "float", required: false, hint: "Second number from Google Maps. Example: 78.876543. With lat+lng, Directions opens route + distance from the driver." }
               - { name: "query", label: "Google Maps search text (if no link)", widget: "string", required: false }
               - { name: "photo", label: "Station photo (optional)", widget: "image", required: false }
