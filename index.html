@@ -1245,7 +1245,7 @@ header{border-bottom:3px solid transparent;border-image:linear-gradient(92deg,#1
           name:st.name||'', where:st.where||'', loc:st.location||st.loc||'',
           kw:Number(st.kw)||0, status:st.status||'Planned',
           amen:Array.isArray(st.amenities)?st.amenities:(Array.isArray(st.amen)?st.amen:[]),
-          maps:st.maps||'', photo:st.photo||'', query:st.query||''
+          maps:st.maps||'', photo:st.photo||'', query:st.query||'', lat:st.lat, lng:st.lng
         };});
         if(typeof renderStations==='function')renderStations();
         if(typeof renderAdmin==='function')renderAdmin();
@@ -1255,8 +1255,12 @@ header{border-bottom:3px solid transparent;border-image:linear-gradient(92deg,#1
   var filter='All';
   function esc(t){return String(t||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function directionsUrl(st){
+    var lat=parseFloat(st.lat), lng=parseFloat(st.lng);
+    if(isFinite(lat)&&isFinite(lng)&&(lat!==0||lng!==0)){
+      return 'https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng+'&travelmode=driving';
+    }
     if(st.maps)return st.maps;
-    return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(st.query||(st.name+', '+String(st.loc).split('—')[0].trim()));
+    return 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(st.query||(st.name+', '+String(st.loc).split('—')[0].trim()))+'&travelmode=driving';
   }
   function renderFilters(){
     var counts={All:stations.length,Live:0,'In Progress':0,Planned:0};
