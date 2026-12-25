@@ -250,7 +250,7 @@ footer ul a:hover{color:#2bf58c}
 .foot-bar{border-top:1px solid rgba(255,255,255,.14);padding:22px 0;display:grid;gap:6px;font-size:13.5px;color:#9fc7b2}
 
 /* ---------- sticky mobile action bar ---------- */
-.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.98);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.25fr 1fr;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));transition:transform .25s}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.98);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1.25fr 1fr;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));transition:transform .25s}
 .mobile-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:var(--bar-h);text-decoration:none;font-weight:800;font-size:13.5px;color:var(--ink);padding:8px 4px}
 .mobile-bar a svg{width:21px;height:21px}
 .mobile-bar a.wa{background:var(--grad-deep);color:#fff;margin:9px 4px;border-radius:999px;min-height:48px;flex-direction:row;gap:8px;font-size:14.5px}
@@ -1183,6 +1183,7 @@ header{border-bottom:3px solid transparent;border-image:linear-gradient(92deg,#1
 </footer>
 
 <nav class="mobile-bar" id="mobileBar" aria-label="Quick actions">
+  <a href="#/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Home</a>
   <a href="#/stations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Stations</a>
   <a class="wa" href="https://wa.me/918190814593?text=Hi%20ArikCharge%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>WhatsApp</a>
   <a href="#/partner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6M2 21h20"/></svg>Partner</a>
