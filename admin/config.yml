@@ -1,0 +1,42 @@
+# ArikCharge admin (Decap CMS) — manages data/stations.json
+# IMPORTANT: GitHub login on GitHub Pages needs an OAuth proxy.
+# After deploying the proxy (see PUBLISHING.md), uncomment base_url/auth_endpoint
+# and replace the placeholder with your proxy URL. Until then, login will not work.
+backend:
+  name: github
+  repo: Aravinthlavan/arik-charge-website
+  branch: main
+  # base_url: https://YOUR-OAUTH-PROXY.example.com
+  # auth_endpoint: auth
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "stations_data"
+    label: "Charging stations"
+    files:
+      - name: "stations"
+        label: "Stations list"
+        file: "data/stations.json"
+        fields:
+          - name: "stations"
+            label: "Stations"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.kw}} kW — {{fields.status}}"
+            fields:
+              - { name: "name", label: "Station name", widget: "string" }
+              - { name: "where", label: "Short location line", widget: "string", hint: "e.g. Near Thirumandurai Toll · Trichy ↔ Chennai Highway" }
+              - { name: "location", label: "Full location description", widget: "text" }
+              - { name: "kw", label: "Power (kW)", widget: "number", value_type: "int", min: 1 }
+              - name: "status"
+                label: "Status"
+                widget: "select"
+                options: ["Live", "In Progress", "Planned"]
+              - name: "amenities"
+                label: "Amenities"
+                widget: "list"
+                hint: "One per line, e.g. App-less payment, Café, Restroom, Parking"
+              - { name: "maps", label: "Google Maps link (optional)", widget: "string", required: false }
+              - { name: "query", label: "Google Maps search text (if no link)", widget: "string", required: false }
+              - { name: "photo", label: "Station photo (optional)", widget: "image", required: false }
