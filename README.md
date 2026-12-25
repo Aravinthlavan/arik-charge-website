@@ -1,12 +1,14 @@
-# ArikCharge Website
+# ArikCharge website
 
-Premium responsive static website starter based on the approved ArikCharge visual direction.
+Live site: https://arikcharge.com (GitHub Pages, custom domain in `CNAME`).
 
-## Files
-- `index.html` — page structure/content
-- `style.css` — colors, layout and responsive design
-- `script.js` — small mobile-menu behavior
-- `assets/arikcharge-logo.png` — supplied ArikCharge logo
+- `index.html` — the whole website (Home, Stations, Solutions, Partner, About,
+  Contact, FAQ) as a hash-routed single page: `/#/stations`, `/#/partner`, …
+- `stations.html`, `solutions.html`, `partner.html`, `about.html`,
+  `contact.html`, `faq.html` — redirect stubs so old/clean links keep working.
+- `data/stations.json` — station list shown on the site. Edit it via the
+  admin at https://arikcharge.com/admin/ (see `PUBLISHING.md`) or directly.
+- `admin/` — Decap CMS admin for adding/editing stations.
+- `assets/` — logo, hero and photos. `assets/uploads/` — admin photo uploads.
 
-## Next phase
-Connect the Charging Hubs cards and Partner enquiries to Supabase, then create the private admin panel so locations/images/status can be edited without changing code.
+Charge fast. Travel further. — Scan. Pay. Charge.
