@@ -1,0 +1,36 @@
+{
+  "stations": [
+    {
+      "name": "Perambalur – Ashwins",
+      "where": "Perambalur · Ashwins",
+      "location": "Perambalur, Tamil Nadu — now being upgraded to 120 kW DC fast charging.",
+      "kw": 120,
+      "status": "In Progress",
+      "amenities": [
+        "App-less payment",
+        "Café",
+        "Restroom",
+        "Parking"
+      ],
+      "maps": "",
+      "photo": "",
+      "query": "Ashwins, Perambalur, Tamil Nadu"
+    },
+    {
+      "name": "Thirumandurai",
+      "where": "Near Thirumandurai Toll · Trichy ↔ Chennai Highway",
+      "location": "Near Thirumandurai Toll on the Trichy ↔ Chennai Highway, Tamil Nadu — coming soon, a planned stop on one of the state’s busiest corridors.",
+      "kw": 120,
+      "status": "Planned",
+      "amenities": [
+        "App-less payment",
+        "Café",
+        "Restroom",
+        "Parking"
+      ],
+      "maps": "",
+      "photo": "",
+      "query": "Thirumandurai Toll, Tamil Nadu"
+    }
+  ]
+}
